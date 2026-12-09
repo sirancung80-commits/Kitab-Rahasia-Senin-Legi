@@ -1,308 +1,1547 @@
 <!DOCTYPE html>
-<html lang="id" class="dark scroll-smooth">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kitab Takdir & Ramalan Lengkap: Neo Amir (Senin Legi • 5 Januari 1997)</title>
-  <meta name="description" content="Analisis Primbon Jawa & Zodiak khusus Neo Amir: Kelahiran 5 Januari 1997 pukul 23:00 WIB (Senin Legi Neptu 9, Capricorn), Ruwatan 3x Pergantian Nama, dan Peta Kebangkitan Usia 30 Tahun." />
-  
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Cinzel & Plus Jakarta Sans -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Kitab Takdir &amp; Ramalan Lengkap: Neo Amir (Senin Legi • 5 Januari 1997)</title>
+  <meta name="description" content="Analisis Primbon Jawa &amp; Astrologi khusus Neo Amir: Kelahiran 5 Januari 1997 pukul 23:00 WIB (Senin Legi Neptu 9, Capricorn), Ruwatan 3x Pergantian Nama, dan Gerbang Emas Usia 30 Tahun (2027)." />
+
+  <!-- Non-blocking Google Fonts (dengan fallback font sistem agar tidak pernah blank saat offline/lambat) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            serif: ['Cinzel', 'Georgia', 'serif'],
-            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            obsidian: {
-              950: '#0B0D10',
-              900: '#111419',
-              850: '#161B22',
-              800: '#1D242E',
-            },
-            gold: {
-              300: '#F5DF96',
-              400: '#E8C564',
-              500: '#D4AF37',
-              600: '#AA8622',
-              700: '#7A5E14',
-            },
-            emerald: {
-              400: '#34D399',
-              500: '#10B981',
-              700: '#047857',
-              800: '#065F46',
-              900: '#064E3B',
-              950: '#022C22',
-            }
-          },
-          boxShadow: {
-            'gold-glow': '0 0 28px -5px rgba(212, 175, 55, 0.25)',
-            'emerald-glow': '0 0 30px -5px rgba(16, 185, 129, 0.22)',
-          }
-        }
-      }
-    }
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 
   <style>
-    body {
-      background-color: #0B0D10;
-      background-image: 
-        radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.14) 0%, transparent 55%),
-        radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.10) 0%, transparent 45%),
-        radial-gradient(circle at 15% 85%, rgba(6, 78, 59, 0.18) 0%, transparent 50%);
-      color: #E5E7EB;
+    /* =========================================================================
+       1. DESIGN TOKENS & VARIABEL TEMA MISTIK JAWA MODERN (SELF-CONTAINED CSS)
+       ========================================================================= */
+    :root {
+      --bg-base: #0a0a0c;
+      --bg-card: #12141a;
+      --bg-card-alt: #171a22;
+      --bg-inset: #0d0f13;
+      --gold-light: #f6e29c;
+      --gold-main: #d4af37;
+      --gold-dim: #9c7c1c;
+      --emerald-light: #6ee7b7;
+      --emerald-main: #10b981;
+      --emerald-dark: #064e3b;
+      --rose-light: #fda4af;
+      --rose-main: #f43f5e;
+      --amber-light: #fcd34d;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --border-gold: rgba(212, 175, 55, 0.32);
+      --border-subtle: rgba(255, 255, 255, 0.09);
+      --font-serif: 'Cinzel', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     }
 
-    .kawung-pattern {
-      background-image: radial-gradient(rgba(212, 175, 55, 0.13) 1px, transparent 1px),
-                        radial-gradient(rgba(16, 185, 129, 0.08) 1px, #0B0D10 1px);
-      background-size: 32px 32px;
-      background-position: 0 0, 16px 16px;
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      background-color: var(--bg-base);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.14) 0%, transparent 55%),
+        radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.11) 0%, transparent 45%),
+        radial-gradient(circle at 15% 90%, rgba(6, 78, 59, 0.18) 0%, transparent 50%);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* =========================================================================
+       2. HEADER & HERO SECTION
+       ========================================================================= */
+    .hero-header {
+      border-bottom: 1px solid var(--border-gold);
+      background-image:
+        radial-gradient(rgba(212, 175, 55, 0.12) 1px, transparent 1px),
+        radial-gradient(rgba(16, 185, 129, 0.08) 1px, var(--bg-base) 1px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+      padding: 22px 0 28px;
+    }
+
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(6, 78, 59, 0.75);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: var(--emerald-light);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--gold-main);
+      box-shadow: 0 0 8px var(--gold-main);
+      animation: pulseGlow 2s infinite;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .btn-github-quick {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(6, 78, 59, 0.55));
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.2s ease;
+    }
+
+    .btn-github-quick:hover, .btn-github-quick:active {
+      border-color: var(--gold-light);
+      transform: translateY(-1px);
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    @media (min-width: 860px) {
+      .hero-grid {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+      }
+    }
+
+    .hero-eyebrow {
+      font-family: var(--font-serif);
+      color: var(--gold-main);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.15;
+      background: linear-gradient(90deg, var(--gold-light), var(--gold-main), var(--emerald-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: var(--gold-light);
+    }
+
+    .hero-subtitle {
+      margin-top: 10px;
+      color: #d1d5db;
+      font-size: 14px;
+      max-width: 650px;
+    }
+
+    .name-strike {
+      color: var(--rose-light);
+      text-decoration: line-through;
+      opacity: 0.85;
+    }
+
+    .name-mid {
+      color: var(--amber-light);
+    }
+
+    .name-active {
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .neptu-badge-card {
+      background: rgba(18, 20, 26, 0.95);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      box-shadow: 0 0 28px -6px rgba(212, 175, 55, 0.25);
+      flex-shrink: 0;
+    }
+
+    .neptu-box {
+      width: 62px;
+      height: 62px;
+      border-radius: 14px;
+      background: linear-gradient(145deg, rgba(212, 175, 55, 0.25), rgba(6, 78, 59, 0.55));
+      border: 1px solid rgba(212, 175, 55, 0.6);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .neptu-box span:first-child {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-main);
+      font-weight: 700;
+    }
+
+    .neptu-box span:last-child {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--gold-light);
+      line-height: 1.05;
+    }
+
+    /* =========================================================================
+       3. STICKY TAB NAVIGATION (MOBILE-FIRST HORIZONTAL SCROLL)
+       ========================================================================= */
+    .tab-nav-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(10, 10, 12, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-gold);
+    }
+
+    .tab-list {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 16px;
+      max-width: 1120px;
+      margin: 0 auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .tab-list::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      touch-action: manipulation;
+    }
+
+    .tab-btn:hover {
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(212, 175, 55, 0.22), rgba(16, 185, 129, 0.2));
+      border-color: rgba(212, 175, 55, 0.55);
+      color: var(--gold-light);
+      box-shadow: 0 0 20px -5px rgba(212, 175, 55, 0.28);
+    }
+
+    /* =========================================================================
+       4. PANEL KONTEN & KARTU KOMPONEN
+       ========================================================================= */
+    main {
+      flex: 1;
+      padding: 24px 0 44px;
     }
 
     .tab-panel {
       display: none;
-      animation: fadeSlideUp 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation: panelFadeIn 0.3s ease forwards;
     }
+
     .tab-panel.active {
       display: block;
     }
 
-    @keyframes fadeSlideUp {
-      from {
-        opacity: 0;
-        transform: translateY(12px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
+    @keyframes panelFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .stack-lg > * + * {
+      margin-top: 22px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .card {
+        padding: 26px;
       }
     }
 
-    /* Sembunyikan scrollbar horizontal pada navigasi tab mobile */
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+    .card-gold {
+      background: linear-gradient(145deg, #13161d, #0f1c19);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 0 30px -8px rgba(212, 175, 55, 0.2);
     }
 
-    ::-webkit-scrollbar {
-      width: 6px;
-      height: 6px;
+    .card-emerald {
+      border-color: rgba(16, 185, 129, 0.35);
     }
-    ::-webkit-scrollbar-track {
-      background: #111419;
+
+    .card-rose {
+      border-color: rgba(244, 63, 94, 0.35);
     }
-    ::-webkit-scrollbar-thumb {
-      background: #27323F;
-      border-radius: 9999px;
+
+    .card-amber {
+      border-color: rgba(252, 211, 77, 0.35);
     }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #D4AF37;
+
+    .eyebrow {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--emerald-light);
+      margin-bottom: 4px;
+    }
+
+    .eyebrow-gold {
+      color: var(--gold-main);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .sub-title {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .body-text {
+      font-size: 14px;
+      color: #d1d5db;
+      line-height: 1.68;
+    }
+
+    /* Grid Responsif */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 860px) {
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 768px) {
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .inset-box {
+      background: var(--bg-inset);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .badge-rose {
+      background: rgba(244, 63, 94, 0.16);
+      border: 1px solid rgba(244, 63, 94, 0.4);
+      color: var(--rose-light);
+    }
+
+    .badge-amber {
+      background: rgba(252, 211, 77, 0.15);
+      border: 1px solid rgba(252, 211, 77, 0.4);
+      color: var(--amber-light);
+    }
+
+    .badge-gold {
+      background: rgba(212, 175, 55, 0.2);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      color: var(--gold-light);
+    }
+
+    .badge-emerald {
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: var(--emerald-light);
+    }
+
+    /* Progress Bar & Grafik */
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: #090b0e;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 10px 0;
+    }
+
+    .progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    .cycle-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .cycle-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .cycle-bar-card {
+      background: var(--bg-inset);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 10px;
+      position: relative;
+    }
+
+    .cycle-bar-card.current {
+      border: 2px solid var(--gold-main);
+      background: rgba(212, 175, 55, 0.08);
+    }
+
+    .cycle-bar-well {
+      height: 82px;
+      background: #08090c;
+      border-radius: 8px;
+      display: flex;
+      align-items: flex-end;
+      padding: 4px;
+      margin: 8px 0;
+    }
+
+    .cycle-bar-fill {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    /* Tabel Responsif */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--bg-inset);
+      color: var(--gold-main);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-gold);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      color: #d1d5db;
+      vertical-align: top;
+    }
+
+    tr.row-current {
+      background: rgba(212, 175, 55, 0.09);
+    }
+
+    /* Form & Tombol Interaktif */
+    .btn-pill {
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      background: rgba(212, 175, 55, 0.12);
+      color: var(--gold-light);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      touch-action: manipulation;
+    }
+
+    .btn-pill:hover, .btn-pill.active-sim {
+      background: rgba(212, 175, 55, 0.28);
+      border-color: var(--gold-light);
+    }
+
+    .btn-primary-gold {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      border: none;
+      background: linear-gradient(135deg, #e5c158, #c49b27);
+      color: #0a0a0c;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+      transition: transform 0.15s ease, opacity 0.2s ease;
+      touch-action: manipulation;
+    }
+
+    .btn-primary-gold:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    select.weton-select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      background: #0d0f13;
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      outline: none;
+    }
+
+    textarea.code-box {
+      width: 100%;
+      min-height: 280px;
+      padding: 14px;
+      border-radius: 12px;
+      background: #08090c;
+      border: 1px solid var(--border-gold);
+      color: var(--emerald-light);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      resize: vertical;
+    }
+
+    /* Toast Notification */
+    .toast-banner {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translate(-50%, 100px);
+      z-index: 9999;
+      background: #141820;
+      border: 1px solid var(--gold-main);
+      color: var(--gold-light);
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    .toast-banner.show {
+      transform: translate(-50%, 0);
+      opacity: 1;
+    }
+
+    footer {
+      border-top: 1px solid rgba(212, 175, 55, 0.18);
+      background: #08090b;
+      padding: 20px 16px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
     }
   </style>
 </head>
-<body class="font-sans antialiased selection:bg-gold-500/30 selection:text-gold-300 min-h-screen flex flex-col">
+<body>
 
-  <!-- Toast Notification (Pengganti alert) -->
-  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
-    <div class="bg-obsidian-850 border border-gold-500/60 text-gold-300 px-4 py-3 rounded-xl shadow-gold-glow flex items-center gap-3 backdrop-blur-md">
-      <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-      </svg>
-      <span id="toast-msg" class="text-sm font-medium">Berhasil disalin ke papan klip!</span>
-    </div>
-  </div>
+  <!-- Notifikasi Toast (Aman tanpa alert) -->
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
 
   <!-- ===================================================================== -->
-  <!-- HEADER: PROFIL KELAHIRAN & SINKRETISME WAKTU NEO AMIR                 -->
+  <!-- HEADER UTAMA: IDENTITAS NEO AMIR                                      -->
   <!-- ===================================================================== -->
-  <header class="relative border-b border-gold-500/20 kawung-pattern pt-6 pb-8 px-4 sm:px-6 lg:px-8 overflow-hidden">
-    <div class="max-w-6xl mx-auto">
-      
-      <!-- Top Bar: Status Gerbang Usia & Quick Export GitHub -->
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/85 border border-emerald-500/35 text-emerald-300 text-xs font-semibold tracking-wider uppercase">
-          <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
-          Arsip Takdir Pribadi &bull; 5 Januari 1997 (23:00 WIB)
+  <header class="hero-header">
+    <div class="container">
+      <div class="top-bar">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>Arsip Takdir Pribadi &bull; 5 Januari 1997 (23:00 WIB)</span>
         </div>
-
-        <button onclick="switchTab('github')" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gradient-to-r from-gold-600/25 to-emerald-900/45 hover:from-gold-500/35 hover:to-emerald-800/55 border border-gold-500/45 text-gold-300 text-xs sm:text-sm font-medium transition-all shadow-gold-glow cursor-pointer">
-          <svg class="w-4 h-4 text-gold-400" fill="currentColor" viewBox="0 0 24 24">
-            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-          </svg>
-          <span>Salin Kode GitHub</span>
+        <button type="button" class="btn-github-quick" onclick="openTab('github')">
+          <span>&#9733; Kode GitHub (1-Klik Salin)</span>
         </button>
       </div>
 
-      <!-- Hero Title & Kartu Neptu + Capricorn -->
-      <div class="flex flex-col lg:flex-row items-center lg:items-end justify-between gap-6">
-        <div class="text-center lg:text-left max-w-2xl">
-          <p class="text-gold-400/95 font-serif tracking-[0.2em] text-xs sm:text-sm uppercase mb-2">
-            Kitab Takdir &amp; Ramalan Lengkap
-          </p>
-          <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-gold-400 to-emerald-300 leading-tight">
-            Neo Amir
-          </h1>
-          <p class="mt-2.5 text-gray-300 text-sm sm:text-base leading-relaxed">
-            Lahir <strong class="text-white">5 Januari 1997, Pukul 23:00 WIB</strong> (Minggu malam Senin). Melalui 3 kali metamorfosis nama (<span class="text-rose-300/90 line-through">Neo Ramaswara</span> &rarr; <span class="text-amber-300/90">Neo Solihin</span> &rarr; <span class="text-gold-300 font-semibold">Neo Amir</span>) sebagai jalan ruwatan memutus <em>lara</em> dan menyelaraskan tuah <strong class="text-emerald-400">Senin Legi (Neptu 9)</strong> dengan ketangguhan <strong class="text-gold-300">Capricorn</strong>.
+      <div class="hero-grid">
+        <div>
+          <div class="hero-eyebrow">Kitab Takdir &amp; Ramalan Lengkap</div>
+          <h1 class="hero-title">Neo Amir</h1>
+          <p class="hero-subtitle">
+            Lahir <strong>5 Januari 1997, Pukul 23:00 WIB</strong> (Minggu malam Senin). Melalui 3x metamorfosis nama
+            (<span class="name-strike">Neo Ramaswara</span> &rarr; <span class="name-mid">Neo Solihin</span> &rarr; <span class="name-active">Neo Amir</span>)
+            sebagai jalan ruwatan memutus <em>lara</em> dan menyelaraskan tuah <strong>Senin Legi (Neptu 9)</strong> dengan ketangguhan <strong>Capricorn</strong>.
           </p>
         </div>
 
-        <!-- Kartu Neptu 9 & Capricorn -->
-        <div class="w-full sm:w-auto shrink-0 bg-obsidian-900/95 border border-gold-500/40 rounded-2xl p-4 sm:p-5 shadow-gold-glow backdrop-blur-md">
-          <div class="flex items-center justify-center sm:justify-start gap-4">
-            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-500/25 via-emerald-900/45 to-obsidian-950 border border-gold-400/55 flex flex-col items-center justify-center shrink-0">
-              <span class="text-[10px] uppercase tracking-widest text-gold-400 font-semibold">Neptu</span>
-              <span class="font-serif text-3xl font-extrabold text-gold-300 leading-none mt-0.5">9</span>
-            </div>
-            <div class="text-left">
-              <div class="text-xs text-emerald-400 font-semibold">Senin (4) + Legi (5) &bull; Capricorn</div>
-              <div class="text-base sm:text-lg font-serif font-bold text-white mt-0.5">Lintang Kelapa &bull; Saturnus</div>
-              <div class="text-xs text-gray-400 mt-1">Usia Saat Ini: <span id="header-exact-age" class="text-gold-300 font-semibold">29 Th (Menuju 30 Th)</span></div>
+        <div class="neptu-badge-card">
+          <div class="neptu-box">
+            <span>Neptu</span>
+            <span>9</span>
+          </div>
+          <div>
+            <div style="font-size: 12px; color: var(--emerald-light); font-weight: 700;">Senin (4) + Legi (5) &bull; Capricorn</div>
+            <div style="font-family: var(--font-serif); font-size: 16px; font-weight: 700; color: #fff; margin-top: 2px;">Lintang Kelapa &bull; Saturnus</div>
+            <div style="font-size: 12px; color: var(--text-muted); margin-top: 3px;">
+              Usia Sekarang: <strong id="header-age-label" style="color: var(--gold-light);">29 Tahun (Menuju 30 Th)</strong>
             </div>
           </div>
         </div>
       </div>
-
-      <!-- Catatan Penting Pergantian Hari Jawa (23:00 WIB) & Sinkretisme -->
-      <div class="mt-6 bg-obsidian-900/90 border border-emerald-500/30 rounded-2xl p-4 sm:p-5">
-        <div class="flex flex-col md:flex-row md:items-center gap-4">
-          <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400 shrink-0">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
-          </div>
-          <div class="text-xs sm:text-sm text-gray-300 leading-relaxed">
-            <span class="font-serif font-bold text-gold-300 uppercase tracking-wider block sm:inline">Kunci Penanggalan Jawa (Kelahiran 23:00 WIB): </span>
-            Dalam kalender Jawa, pergantian hari dimulai sejak waktu <strong class="text-white">Maghrib (pukul 18:00 WIB)</strong>. Karena Neo Amir lahir pada Minggu malam Senin pukul <strong class="text-emerald-300">23:00 WIB</strong>, ia secara mutlak berweton <strong class="text-gold-300">Senin Legi (Neptu 9)</strong>, Tahun Jawa <strong class="text-white">1929 (Tahun Je)</strong>, Bulan <strong class="text-white">Ruwah / Sya'ban</strong>, dan berada di gerbang peralihan <strong class="text-emerald-300">Wuku Bala menuju Wuku Sungsang</strong> (Wuku ke-25/26 yang menandakan jiwa petarung mandiri yang berjuang menaklukkan nasibnya sendiri).
-          </div>
-        </div>
-      </div>
-
-      <!-- 4 Kartu Sinkretisme Inti Neo Amir -->
-      <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3">
-        <div class="bg-obsidian-900/85 border border-gold-500/25 rounded-xl p-3.5">
-          <div class="text-gold-400 text-[11px] font-semibold uppercase tracking-wider mb-1">Weton &amp; Lintang</div>
-          <div class="font-serif font-bold text-white text-sm sm:text-base">Senin Legi (9)</div>
-          <div class="text-[11px] text-gray-400 mt-0.5">Lintang Kelapa &bull; Lakuning Angin</div>
-        </div>
-
-        <div class="bg-obsidian-900/85 border border-emerald-500/25 rounded-xl p-3.5">
-          <div class="text-emerald-400 text-[11px] font-semibold uppercase tracking-wider mb-1">Zodiak &amp; Planet</div>
-          <div class="font-serif font-bold text-white text-sm sm:text-base">Capricorn (Decan 2)</div>
-          <div class="text-[11px] text-gray-400 mt-0.5">Elemen Tanah &bull; Planet Saturnus</div>
-        </div>
-
-        <div class="bg-obsidian-900/85 border border-gold-500/25 rounded-xl p-3.5">
-          <div class="text-gold-400 text-[11px] font-semibold uppercase tracking-wider mb-1">Garis Rezeki &amp; Rakam</div>
-          <div class="font-serif font-bold text-white text-sm sm:text-base">Tunggak Semi</div>
-          <div class="text-[11px] text-gray-400 mt-0.5">Mantri Sinaroja &bull; Arah Timur-Utara</div>
-        </div>
-
-        <div class="bg-obsidian-900/85 border border-emerald-500/25 rounded-xl p-3.5">
-          <div class="text-emerald-400 text-[11px] font-semibold uppercase tracking-wider mb-1">Waktu Lahir Keramat</div>
-          <div class="font-serif font-bold text-white text-sm sm:text-base">23:00 WIB (Wengi)</div>
-          <div class="text-[11px] text-gray-400 mt-0.5">Kala Wengi &bull; Intuisi &amp; Daya Batin</div>
-        </div>
-      </div>
-
     </div>
   </header>
 
   <!-- ===================================================================== -->
-  <!-- NAVIGASI TAB UTAMA                                                    -->
+  <!-- NAVIGASI 6 TAB LENGKAP                                                -->
   <!-- ===================================================================== -->
-  <nav class="sticky top-0 z-40 bg-obsidian-950/90 backdrop-blur-lg border-b border-gold-500/20">
-    <div class="max-w-6xl mx-auto px-2 sm:px-6 lg:px-8">
-      <div class="flex overflow-x-auto no-scrollbar py-2.5 gap-1.5 sm:gap-2" role="tablist">
-        
-        <button onclick="switchTab('nama')" id="tab-btn-nama" role="tab" aria-selected="true"
-          class="tab-btn active shrink-0 flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-gradient-to-r from-gold-500/20 to-emerald-900/40 text-gold-300 border border-gold-500/50 shadow-gold-glow cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
-          <span>1. 3x Metamorfosis Nama</span>
-        </button>
-
-        <button onclick="switchTab('watak')" id="tab-btn-watak" role="tab" aria-selected="false"
-          class="tab-btn shrink-0 flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all text-gray-400 hover:text-gray-200 hover:bg-obsidian-800/70 border border-transparent cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
-          <span>2. Watak &amp; Rahasia Batin</span>
-        </button>
-
-        <button onclick="switchTab('umur')" id="tab-btn-umur" role="tab" aria-selected="false"
-          class="tab-btn shrink-0 flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all text-gray-400 hover:text-gray-200 hover:bg-obsidian-800/70 border border-transparent cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
-          <span>3. Peta Nasib (Usia 29 &rarr; 30)</span>
-        </button>
-
-        <button onclick="switchTab('jodoh')" id="tab-btn-jodoh" role="tab" aria-selected="false"
-          class="tab-btn shrink-0 flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all text-gray-400 hover:text-gray-200 hover:bg-obsidian-800/70 border border-transparent cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
-          <span>4. Jodoh, Rezeki &amp; Pantangan</span>
-        </button>
-
-        <button onclick="switchTab('github')" id="tab-btn-github" role="tab" aria-selected="false"
-          class="tab-btn shrink-0 flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium transition-all text-gray-400 hover:text-gray-200 hover:bg-obsidian-800/70 border border-transparent cursor-pointer">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-          <span>5. Kode GitHub (1-Klik Salin)</span>
-        </button>
-
-      </div>
+  <nav class="tab-nav-wrapper" aria-label="Menu Utama Kitab Takdir Neo Amir">
+    <div class="tab-list" id="tab-list" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="identitas" onclick="openTab('identitas')" role="tab" aria-selected="true">
+        1. Identitas &amp; Sinkretisme
+      </button>
+      <button type="button" class="tab-btn" data-tab="nama" onclick="openTab('nama')" role="tab" aria-selected="false">
+        2. 3x Metamorfosis Nama
+      </button>
+      <button type="button" class="tab-btn" data-tab="watak" onclick="openTab('watak')" role="tab" aria-selected="false">
+        3. Watak &amp; Siklus 29&rarr;30 Th
+      </button>
+      <button type="button" class="tab-btn" data-tab="jodoh" onclick="openTab('jodoh')" role="tab" aria-selected="false">
+        4. Kalkulator Jodoh 35 Weton
+      </button>
+      <button type="button" class="tab-btn" data-tab="selapanan" onclick="openTab('selapanan')" role="tab" aria-selected="false">
+        5. Kalender Selapanan &amp; Hari Baik
+      </button>
+      <button type="button" class="tab-btn" data-tab="github" onclick="openTab('github')" role="tab" aria-selected="false">
+        6. Kode HTML GitHub Pages
+      </button>
     </div>
   </nav>
 
   <!-- ===================================================================== -->
   <!-- KONTEN UTAMA                                                          -->
   <!-- ===================================================================== -->
-  <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <main class="container">
 
     <!-- =================================================================== -->
-    <!-- TAB 1: 3x METAMORFOSIS NAMA (RUWATAN TAKDIR)                        -->
+    <!-- TAB 1: IDENTITAS & SINKRETISME 5 JANUARI 1997 (23:00 WIB)           -->
     <!-- =================================================================== -->
-    <section id="panel-nama" class="tab-panel active space-y-8">
-      
-      <!-- Pengantar Ruwatan Nama Mandiri -->
-      <div class="bg-gradient-to-br from-obsidian-900 via-obsidian-850 to-emerald-950/30 border border-gold-500/35 rounded-2xl p-6 sm:p-8 shadow-gold-glow">
-        <span class="text-xs font-semibold uppercase tracking-widest text-emerald-400">Kawruh Jeneng &amp; Bobot Aksara</span>
-        <h2 class="font-serif text-xl sm:text-2xl font-bold text-gold-300 mt-1">Ruwatan Takdir: Mengapa Pergantian Nama 3x Ini Terjadi?</h2>
-        <p class="mt-3 text-sm sm:text-base text-gray-300 leading-relaxed">
-          Dalam tradisi spiritual Jawa kuno, <strong class="text-white">"Jeneng iku donga lan wadah"</strong> (nama adalah doa sekaligus wadah energi). Jika bobot spiritual sebuah nama terlalu berat dibandingkan neptu kelahiran (<strong class="text-gold-300">Neptu 9 Senin Legi</strong>), pemiliknya akan mengalami <em>kabotan jeneng</em>—hidupnya penuh tekanan, sakit hati, hambatan rezeki, dan <em>lara</em> (penderitaan batin). Perjalanan 3 kali pergantian nama pada diri <strong class="text-white">Neo Amir</strong> bukanlah kebetulan, melainkan <strong class="text-emerald-400">proses ruwatan alamiah</strong> untuk menemukan frekuensi yang paling selaras dengan takdirnya.
+    <section id="panel-identitas" class="tab-panel active stack-lg">
+      <div class="card card-gold">
+        <span class="eyebrow">Kunci Penanggalan Jawa &amp; Astrologi</span>
+        <h2 class="section-title">Sinkretisme Kelahiran: 5 Januari 1997, Pukul 23:00 WIB</h2>
+        <p class="body-text">
+          Dalam tradisi penanggalan Jawa, pergantian hari dimulai sejak waktu <strong>Maghrib (pukul 18:00 WIB)</strong>. Karena Neo Amir lahir pada Minggu malam Senin pukul <strong>23:00 WIB</strong>, secara mutlak ia masuk dalam perhitungan hari <strong>Senin Legi (Neptu 9)</strong>, Tahun Jawa <strong>1929 (Tahun Je)</strong>, Bulan <strong>Ruwah / Sya'ban</strong>, dan berada di perbatasan <strong>Wuku Bala menuju Wuku Sungsang</strong>.
+        </p>
+
+        <div class="grid-4" style="margin-top: 18px;">
+          <div class="inset-box">
+            <span class="eyebrow eyebrow-gold">Weton &amp; Neptu</span>
+            <div class="sub-title">Senin Legi (9)</div>
+            <div style="font-size: 12px; color: var(--text-muted);">Senin (4) + Legi (5)<br>Naungan Lintang Kelapa</div>
+          </div>
+
+          <div class="inset-box">
+            <span class="eyebrow">Zodiak &amp; Planet</span>
+            <div class="sub-title">Capricorn (Decan 2)</div>
+            <div style="font-size: 12px; color: var(--text-muted);">Elemen Tanah &bull; Saturnus<br>Pekerja keras &amp; visioner</div>
+          </div>
+
+          <div class="inset-box">
+            <span class="eyebrow eyebrow-gold">Garis Rezeki</span>
+            <div class="sub-title">Tunggak Semi</div>
+            <div style="font-size: 12px; color: var(--text-muted);">Rakam Mantri Sinaroja<br>Arah Hoki: Timur &amp; Utara</div>
+          </div>
+
+          <div class="inset-box">
+            <span class="eyebrow">Waktu Keramat</span>
+            <div class="sub-title">23:00 WIB (Wengi)</div>
+            <div style="font-size: 12px; color: var(--text-muted);">Kala Wengi / Hening<br>Intuisi &amp; doa tengah malam</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-emerald">
+          <span class="eyebrow">Arti Wuku Bala &rarr; Sungsang</span>
+          <h3 class="sub-title">Jiwa Mandiri yang Menaklukkan Nasib Sendiri</h3>
+          <p class="body-text">
+            Kelahiran di batas Wuku Bala menuju Sungsang menandakan seseorang yang tidak bisa bergantung pada warisan atau kemudahan orang lain. Justru ketika berdiri di atas kaki sendiri dan berani merantau atau membangun sistem mandiri, tuah kejayaannya terbuka lebar.
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="eyebrow eyebrow-gold">Perpaduan Kayu-Angin &amp; Tanah</span>
+          <h3 class="sub-title">Keseimbangan Lembut di Luar, Baja di Dalam</h3>
+          <p class="body-text">
+            Senin Legi berwatak <em>Lakuning Angin</em> (ramah, pemaaf, mudah bergaul), sementara Capricorn berunsur Tanah di bawah Saturnus (disiplin, realistis, tahan banting). Perpaduan ini menjadikan Neo Amir sebagai negosiator ulung sekaligus pelindung keluarga yang kokoh.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 2: 3x METAMORFOSIS NAMA (RUWATAN TAKDIR)                        -->
+    <!-- =================================================================== -->
+    <section id="panel-nama" class="tab-panel stack-lg">
+      <div class="card card-gold">
+        <span class="eyebrow">Kawruh Jeneng &amp; Bobot Aksara</span>
+        <h2 class="section-title">Ruwatan Takdir: Perjalanan 3x Pergantian Nama</h2>
+        <p class="body-text">
+          Pepatah Jawa menyatakan <em>"Jeneng iku donga lan wadah"</em> (nama adalah doa sekaligus wadah energi). Ketika bobot nama lahir terlalu berat bagi <strong>Neptu 9 (Senin Legi)</strong>, terjadilah <em>kabotan jeneng</em> yang memicu <strong>lara</strong> (tekanan batin, pengkhianatan, dan hambatan berulang). Pergantian nama sebanyak 3 kali ini merupakan proses penyelarasan frekuensi menuju puncak takdir.
         </p>
       </div>
 
-      <!-- Timeline 3 Fase Metamorfosis Nama -->
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        
-        <!-- FASE 1: NEO RAMASWARA -->
-        <div class="bg-obsidian-900/95 border border-rose-500/35 rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden">
+      <div class="grid-3">
+        <!-- Fase 1 -->
+        <div class="card card-rose">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span class="badge badge-rose">Fase I &bull; Nama Lahir</span>
+            <span style="font-size:11px; color:var(--text-muted);">13 Huruf</span>
+          </div>
+          <h3 class="sub-title" style="color: var(--rose-light); font-size: 1.3rem;">Neo Ramaswara</h3>
+          <p style="font-size:12px; color:var(--rose-light); opacity:0.85; margin-bottom:12px;"><em>"Suara/Gaung Rama yang Agung"</em></p>
+          <p class="body-text">
+            <strong>Kabotan Jeneng (42% Selaras):</strong> Getaran nama ksatria agung (unsur Api-Surya) berbenturan keras dengan wadah Senin Legi (Neptu 9, unsur Kayu-Angin). Akibatnya hidup terasa berat, sering menanggung beban masalah orang lain, mengalami <em>lara</em> batin/fisik, dan rencana besar kerap kandas di akhir.
+          </p>
+        </div>
+
+        <!-- Fase 2 -->
+        <div class="card card-amber">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span class="badge badge-amber">Fase II &bull; Transisi</span>
+            <span style="font-size:11px; color:var(--text-muted);">10 Huruf</span>
+          </div>
+          <h3 class="sub-title" style="color: var(--amber-light); font-size: 1.3rem;">Neo Solihin</h3>
+          <p style="font-size:12px; color:var(--amber-light); opacity:0.85; margin-bottom:12px;"><em>"Orang yang Saleh / Damai"</em></p>
+          <p class="body-text">
+            <strong>Peredam Badai (74% Selaras):</strong> Berfungsi sebagai air penyejuk yang memadamkan bara kesialan fase pertama dan menenangkan batin. Namun getaran <em>Solihin</em> bersifat terlalu pasif/mengalah, sehingga membuat Neo sering dimanfaatkan orang lain dan belum memaksimalkan jiwa pemimpinnya.
+          </p>
+        </div>
+
+        <!-- Fase 3 -->
+        <div class="card card-gold">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span class="badge badge-gold">Fase III &bull; Nama Final</span>
+            <span style="font-size:11px; color:var(--emerald-light);">7 Huruf (Sempurna)</span>
+          </div>
+          <h3 class="sub-title" style="color: var(--gold-light); font-size: 1.3rem;">Neo Amir</h3>
+          <p style="font-size:12px; color:var(--emerald-light); margin-bottom:12px;"><em>"Pemimpin / Pemegang Amanah / Memakmurkan"</em></p>
+          <p class="body-text">
+            <strong>Kunci Takdir (96% Selaras):</strong> Terdiri dari 7 huruf yang ringkas, padat, dan membumi. Mengaktifkan tuah <em>Mantri Sinaroja</em> pada Senin Legi sekaligus membangkitkan ketegasan Capricorn. Mengunci kebocoran rezeki dan membuka gerbang kemapanan usia 30+ tahun.
+          </p>
+        </div>
+      </div>
+
+      <!-- Simulator Resonansi Nama -->
+      <div class="card">
+        <span class="eyebrow eyebrow-gold">Uji Frekuensi &amp; Aksara</span>
+        <h3 class="sub-title">Simulasi Resonansi 3 Nama terhadap Neptu 9</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0 16px;">
+          <button type="button" class="btn-pill" id="sim-btn-ramaswara" onclick="renderNameSim('ramaswara')">Neo Ramaswara (42%)</button>
+          <button type="button" class="btn-pill" id="sim-btn-solihin" onclick="renderNameSim('solihin')">Neo Solihin (74%)</button>
+          <button type="button" class="btn-pill active-sim" id="sim-btn-amir" onclick="renderNameSim('amir')">Neo Amir (96% Aktif)</button>
+        </div>
+        <div id="name-sim-box" class="inset-box"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 3: WATAK, RAHASIA BATIN & PETA SIKLUS UMUR (29 -> 30 TAHUN)     -->
+    <!-- =================================================================== -->
+    <section id="panel-watak" class="tab-panel stack-lg">
+      <!-- Banner Gerbang Usia 30 Tahun -->
+      <div class="card card-gold">
+        <span class="badge badge-gold" style="margin-bottom:8px;">Titik Balik Takdir &bull; Usia 29 Menuju 30 Tahun (5 Januari 2027)</span>
+        <h2 class="section-title">Dari Kawah Candradimuka (24–30 Th) ke Puncak Tunggak Semi (30+ Th)</h2>
+        <p class="body-text">
+          Dalam hitungan Pal Srigati Neptu 9, rentang usia <strong>24–30 tahun</strong> adalah fase ujian batin dan pengorbanan terberat (Skor 2). Pengukuhan nama <strong>Neo Amir</strong> di penghujung usia 29 tahun menjadi gerbang pembuka <em>Saturn Return</em> Capricorn: tepat memasuki usia <strong>30 tahun pada 5 Januari 2027</strong>, grafik nasib melesat ke <strong>Skor 6 (Puncak Kejayaan Pertama 2027–2032)</strong>.
+        </p>
+        <div class="inset-box" style="margin-top:14px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
-              <span class="px-3 py-1 rounded-full bg-rose-500/15 border border-rose-500/35 text-rose-300 text-xs font-bold">Fase I &bull; Nama Lahir</span>
-              <span class="text-xs font-mono text-gray-400">13 Huruf &bull; Kabotan Jeneng</span>
+            <span style="font-size:12px; color:var(--text-muted);">Hitung Mundur Gerbang Emas Usia 30 Tahun (5 Januari 2027):</span>
+          </div>
+          <div id="countdown-30-label" style="font-weight:800; color:var(--emerald-light); font-size:14px;">Menghitung...</div>
+        </div>
+      </div>
+
+      <!-- Kelebihan vs Kekurangan -->
+      <div class="grid-2">
+        <div class="card card-emerald">
+          <span class="eyebrow">Sisi Terang</span>
+          <h3 class="sub-title" style="color:var(--emerald-light);">Kelebihan &amp; Kekuatan Utama Neo Amir</h3>
+          <div class="stack-lg" style="margin-top:12px;">
+            <div class="inset-box">
+              <strong style="color:#fff; display:block; margin-bottom:3px;">1. Mental Baja Tempaan Fase Lara</strong>
+              <span class="body-text" style="font-size:13px;">Ujian berat di masa <em>Ramaswara</em> membentuk ketahanan mental luar biasa; masalah yang menjatuhkan orang lain justru membuatnya semakin matang.</span>
             </div>
-            <h3 class="font-serif text-2xl font-bold text-rose-200">Neo Ramaswara</h3>
-            <p class="text-xs text-rose-300/80 mt-1 italic">"Neo" (Baru) + "Ramaswara" (Suara/Gaung Rama yang Agung)</p>
-            
-            <div class="mt-4 pt-4 border-t border-white/10 space-y-3 text-sm text-gray-300 leading-relaxed">
-              <p>
-                <strong class="text-white">Analisis Ketidakseimbangan Energi:</strong> Kata <em>Ramaswara</em> memiliki getaran ksatria agung (Neptu bobot tinggi / unsur Api-Surya), sedangkan wadah kelahirannya adalah <strong class="text-gold-300">Senin Legi (Neptu 9, unsur Kayu-Angin)</strong> yang lembut.
-              </p>
-              <p>
-                <strong class="text-rose-300">Dampak Takdir ("Lara"):</strong> Terjadi gesekan keras antara nama dan weton. Pemilik nama ini sering menanggung beban masalah keluarga atau orang lain, mengalami pengkhianatan kepercayaan, sakit batin/fisik yang berulang, serta rencana besar yang kerap kandas di detik akhir.
-              </p>
+            <div class="inset-box">
+              <strong style="color:#fff; display:block; margin-bottom:3px;">2. Radar Intuisi Tajam (Lahir 23:00 WIB)</strong>
+              <span class="body-text" style="font-size:13px;">Kelahiran menjelang tengah malam memberinya kepekaan batin tinggi dalam membaca karakter orang dan menangkap peluang tersembunyi.</span>
+            </div>
+            <div class="inset-box">
+              <strong style="color:#fff; display:block; margin-bottom:3px;">3. Tuah Rezeki Tunggak Semi</strong>
+              <span class="body-text" style="font-size:13px;">Rezekinya ibarat tunggak pohon yang selalu bertunas kembali; sesulit apa pun keadaan, selalu ada jalan pertolongan tak terduga.</span>
             </div>
           </div>
+        </div>
 
-          <div class="mt-5 pt-3 borde
+        <div class="card card-amber">
+          <span class="eyebrow eyebrow-gold">Sisi Bayangan &amp; Rahasia Batin</span>
+          <h3 class="sub-title" style="color:var(--amber-light);">Titik Rawan yang Wajib Dikendalikan</h3>
+          <div class="stack-lg" style="margin-top:12px;">
+            <div class="inset-box">
+              <strong style="color:#fff; display:block; margin-bottom:3px;">1. Tempurung Lintang Kelapa (Memendam Luka)</strong>
+              <span class="body-text" style="font-size:13px;">Tampak ceria dan menjadi tempat curhat orang lain, tetapi memendam beban berat sendirian hingga rawan kelelahan fisik/lambung.</span>
+            </div>
+            <div class="inset-box">
+              <strong style="color:#fff; display:block; margin-bottom:3px;">2. Sisa Sifat Terlalu Mengalah (Efek Solihin)</strong>
+              <span class="body-text" style="font-size:13px;">Sering berkorban demi menjaga suasana tetap damai, namun kerap tidak dihargai. Dengan nama <em>Amir</em>, ia wajib berani berkata "tidak".</span>
+            </div>
+            <div class="inset-box">
+              <strong style="color:#fff; display:block; margin-bottom:3px;">3. Overthinking Tengah Malam (Jam 23:00–02:00)</strong>
+              <span class="body-text" style="font-size:13px;">Pikiran paling tajam di malam hari; gunakan waktu pukul 23:00 WIB untuk doa dan perencanaan strategis, bukan meratapi masa lalu.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grafik & Tabel Pal Srigati Usia 0 - 60 Tahun -->
+      <div class="card">
+        <span class="eyebrow eyebrow-gold">Pal Srigati Neptu 9</span>
+        <h3 class="section-title">Peta Perjalanan Hidup Neo Amir (Usia 0 – 60 Tahun)</h3>
+        <div id="cycle-bars-container" class="cycle-grid"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Rentang Usia</th>
+                <th>Skor</th>
+                <th>Fase &amp; Nama</th>
+                <th>Ramalan Dinamika Kehidupan</th>
+              </tr>
+            </thead>
+            <tbody id="cycle-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 4: KALKULATOR JODOH & RELASI 35 WETON                           -->
+    <!-- =================================================================== -->
+    <section id="panel-jodoh" class="tab-panel stack-lg">
+      <div class="card card-gold">
+        <span class="eyebrow">Perhitungan Neptu Gabungan (9 + Pasangan)</span>
+        <h2 class="section-title">Kalkulator Jodoh &amp; Mitra Bisnis Khusus Neo Amir</h2>
+        <p class="body-text">
+          Dengan karakter mendalam dan tanggung jawab besar, Neo Amir membutuhkan pasangan yang hangat, suportif, dan mampu menjadi tempat pulang yang menenangkan. Pilih pasangan emas di bawah atau pilih dari 35 weton lengkap:
+        </p>
+
+        <div style="margin: 14px 0;">
+          <div style="font-size:11px; font-weight:700; color:var(--gold-main); text-transform:uppercase; margin-bottom:8px;">
+            Rekomendasi Pasangan Emas (Klik untuk Uji Cepat):
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button type="button" class="btn-pill" onclick="pickPartner('Jumat Wage')">Jumat Wage (10)</button>
+            <button type="button" class="btn-pill" onclick="pickPartner('Selasa Pon')">Selasa Pon (10)</button>
+            <button type="button" class="btn-pill" onclick="pickPartner('Sabtu Legi')">Sabtu Legi (14)</button>
+            <button type="button" class="btn-pill" onclick="pickPartner('Jumat Kliwon')">Jumat Kliwon (14)</button>
+            <button type="button" class="btn-pill" onclick="pickPartner('Minggu Pahing')">Minggu Pahing (14)</button>
+            <button type="button" class="btn-pill" onclick="pickPartner('Rabu Kliwon')">Rabu Kliwon (15)</button>
+            <button type="button" class="btn-pill" onclick="pickPartner('Kamis Pon')">Kamis Pon (15)</button>
+          </div>
+        </div>
+
+        <div class="grid-2" style="align-items:center;">
+          <div class="inset-box">
+            <span class="eyebrow eyebrow-gold">Weton Utama</span>
+            <div class="sub-title">Neo Amir &bull; Senin Legi</div>
+            <div style="font-size:12px; color:var(--emerald-light);">Neptu: 9 (Capricorn &bull; 5 Jan 1997)</div>
+          </div>
+
+          <div class="inset-box">
+            <label for="partner-weton-select" class="eyebrow" style="margin-bottom:6px;">Pilih Weton Pasangan / Mitra (35 Weton)</label>
+            <select id="partner-weton-select" class="weton-select" onchange="runJodohCalc()"></select>
+          </div>
+        </div>
+
+        <div id="jodoh-result-area" style="margin-top: 18px;"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 5: KALENDER SELAPANAN (35 HARIAN) & HARI BAIK                    -->
+    <!-- =================================================================== -->
+    <section id="panel-selapanan" class="tab-panel stack-lg">
+      <div class="card card-gold">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+          <div>
+            <span class="eyebrow">Siklus 35 Harian Jawa</span>
+            <h2 class="section-title" style="margin-bottom:0;">Jadwal Weton Selapanan Senin Legi Terdekat</h2>
+          </div>
+          <span id="today-label" class="badge badge-emerald"></span>
+        </div>
+        <p class="body-text" style="margin-bottom:16px;">
+          Setiap 35 hari sekali, hari kelahiran <strong>Senin Legi</strong> kembali berulang. Gunakan momentum ini—terutama pada pukul <strong>23:00 WIB</strong>—untuk doa hajat besar, refleksi diri, dan sedekah syukur.
+        </p>
+        <div id="selapanan-cards" class="grid-3"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card card-emerald">
+          <span class="eyebrow">Hari Kejayaan (Dino Becik)</span>
+          <h3 class="sub-title">Jumat Legi &amp; Rabu Kliwon</h3>
+          <p class="body-text">
+            Hari terbaik bagi Neo Amir untuk memulai usaha baru, melamar peluang strategis, menandatangani kontrak penting, atau bepergian jauh mencari rezeki ke arah <strong>Timur</strong> dan <strong>Utara</strong>.
+          </p>
+        </div>
+
+        <div class="card card-rose">
+          <span class="eyebrow" style="color:var(--rose-light);">Hari Naas &amp; Pantangan Utama</span>
+          <h3 class="sub-title">Kamis Wage &amp; Sabtu Kliwon</h3>
+          <p class="body-text">
+            Hindari spekulasi keuangan berisiko tinggi dan perdebatan emosional pada dua hari ini. Pantangan utama Neo Amir: jangan meminjamkan uang besar karena rasa tidak enak hati, dan jangan mengambil keputusan impulsif di atas jam 11 malam.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TAB 6: KODE HTML LENGKAP SIAP GITHUB PAGES (1-KLIK SALIN)           -->
+    <!-- =================================================================== -->
+    <section id="panel-github" class="tab-panel stack-lg">
+      <div class="card card-gold">
+        <span class="eyebrow">100% Standalone Single-File HTML</span>
+        <h2 class="section-title">Salin &amp; Unggah ke GitHub Pages Lewat HP</h2>
+        <p class="body-text" style="margin-bottom: 16px;">
+          Aplikasi ini dirancang tanpa dependensi eksternal yang berat sehingga tidak pernah error atau layar kosong di browser HP. Ketuk tombol emas di bawah untuk menyalin seluruh kode <code>index.html</code>:
+        </p>
+
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom: 18px;">
+          <button type="button" class="btn-primary-gold" onclick="copyStandaloneHtml()">
+            &#128203; Salin Seluruh Kode (index.html)
+          </button>
+          <button type="button" class="btn-pill" onclick="selectAllCodeBox()">
+            Pilih Semua Teks Manual
+          </button>
+        </div>
+
+        <div class="grid-4" style="margin-bottom: 18px;">
+          <div class="inset-box">
+            <strong style="color:var(--gold-light); font-size:12px;">1. Salin Kode</strong>
+            <p style="font-size:12px; color:#d1d5db; margin-top:4px;">Ketuk tombol emas di atas hingga muncul notifikasi berhasil tersalin.</p>
+          </div>
+          <div class="inset-box">
+            <strong style="color:var(--gold-light); font-size:12px;">2. Buka GitHub</strong>
+            <p style="font-size:12px; color:#d1d5db; margin-top:4px;">Buka <strong>github.com</strong> di browser HP &amp; buat repositori baru.</p>
+          </div>
+          <div class="inset-box">
+            <strong style="color:var(--gold-light); font-size:12px;">3. Buat index.html</strong>
+            <p style="font-size:12px; color:#d1d5db; margin-top:4px;">Pilih <strong>Create new file</strong>, beri nama <code>index.html</code>, lalu <em>Paste</em>.</p>
+          </div>
+          <div class="inset-box">
+            <strong style="color:var(--gold-light); font-size:12px;">4. Aktifkan Pages</strong>
+            <p style="font-size:12px; color:#d1d5db; margin-top:4px;">Masuk <strong>Settings &rarr; Pages</strong>, pilih branch <code>main</code> &rarr; Save.</p>
+          </div>
+        </div>
+
+        <label for="github-code-textarea" class="eyebrow eyebrow-gold" style="margin-bottom:6px;">Source Code Lengkap (index.html)</label>
+        <textarea id="github-code-textarea" class="code-box" readonly aria-label="Kode sumber lengkap index.html"></textarea>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="font-family:var(--font-serif); color:var(--gold-main); margin-bottom:4px;">
+        Kitab Takdir &amp; Ramalan Lengkap: Neo Amir (Senin Legi &bull; 5 Januari 1997, 23:00 WIB)
+      </p>
+      <p>Primbon &amp; astrologi adalah cermin mawas diri; ketegasan "Amir", ikhtiar nyata, dan doa adalah penentu utama.</p>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT DENGAN ERROR BOUNDARY & FALLBACK MOBILE BROWSER            -->
+  <!-- ===================================================================== -->
+  <script>
+    // Simpan snapshot bersih dokumen sebelum dimodifikasi oleh script dinamis
+    var CLEAN_DOCUMENT_HTML = '';
+    try {
+      CLEAN_DOCUMENT_HTML = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    } catch (err) {
+      CLEAN_DOCUMENT_HTML = '';
+    }
+
+    // 1. NOTIFIKASI TOAST AMAN (PENGGANTI ALERT)
+    function showToast(message) {
+      try {
+        var toast = document.getElementById('toast-banner');
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 3200);
+      } catch (e) {}
+    }
+
+    // 2. NAVIGASI TAB ANTI-BUG (SUPPORT INLINE ONCLICK & EVENT DELEGATION)
+    function openTab(tabName) {
+      try {
+        var panels = document.querySelectorAll('.tab-panel');
+        for (var i = 0; i < panels.length; i++) {
+          panels[i].classList.remove('active');
+        }
+
+        var buttons = document.querySelectorAll('.tab-btn');
+        for (var j = 0; j < buttons.length; j++) {
+          var btn = buttons[j];
+          var isMatch = btn.getAttribute('data-tab') === tabName;
+          if (isMatch) {
+            btn.classList.add('active');
+            btn.setAttribute('aria-selected', 'true');
+            if (typeof btn.scrollIntoView === 'function') {
+              try {
+                btn.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+              } catch (scrollErr) {}
+            }
+          } else {
+            btn.classList.remove('active');
+            btn.setAttribute('aria-selected', 'false');
+          }
+        }
+
+        var target = document.getElementById('panel-' + tabName);
+        if (target) {
+          target.classList.add('active');
+        }
+
+        if (tabName === 'github') {
+          fillCodeTextarea();
+        }
+      } catch (err) {
+        console.error('Tab switch error:', err);
+      }
+    }
+
+    // 3. SIMULASI 3x METAMORFOSIS NAMA
+    var NAME_SIM_DATA = {
+      ramaswara: {
+        title: 'Neo Ramaswara (Fase I • Nama Lahir)',
+        meta: '13 Huruf • Unsur Api-Surya (Kabotan Jeneng)',
+        pct: 42,
+        color: '#f43f5e',
+        badgeClass: 'badge-rose',
+        desc: 'Bobot getaran ksatria agung pada kata "Ramaswara" terlalu berat bagi wadah Senin Legi (Neptu 9). Di fase ini Neo sering menanggung masalah orang lain, mengalami pengkhianatan kepercayaan, dan tekanan batin/fisik ("lara").'
+      },
+      solihin: {
+        title: 'Neo Solihin (Fase II • Nama Transisi)',
+        meta: '10 Huruf • Unsur Air-Damai (Penyembuhan)',
+        pct: 74,
+        color: '#fcd34d',
+        badgeClass: 'badge-amber',
+        desc: 'Nama "Solihin" berhasil meredam badai kesialan dan menyembuhkan luka mental fase pertama. Namun sifat namanya terlalu mengalah sehingga potensi kepemimpinan Capricorn dan tuah Mantri Sinaroja belum muncul optimal.'
+      },
+      amir: {
+        title: 'Neo Amir (Fase III • Nama Final)',
+        meta: '7 Huruf • Unsur Tanah-Angin (Pemimpin & Amanah)',
+        pct: 96,
+        color: '#10b981',
+        badgeClass: 'badge-gold',
+        desc: 'Ringkas, tegas, dan membumi dalam 7 huruf. "Neo Amir" menghentikan kebocoran energi akibat terlalu mengalah, menyatukan kelembutan Senin Legi (9) dengan ketangguhan Capricorn, dan membuka gerbang kemapanan usia 30+ tahun.'
+      }
+    };
+
+    function renderNameSim(key) {
+      try {
+        var keys = ['ramaswara', 'solihin', 'amir'];
+        for (var i = 0; i < keys.length; i++) {
+          var b = document.getElementById('sim-btn-' + keys[i]);
+          if (b) {
+            if (keys[i] === key) b.classList.add('active-sim');
+            else b.classList.remove('active-sim');
+          }
+        }
+
+        var d = NAME_SIM_DATA[key] || NAME_SIM_DATA.amir;
+        var box = document.getElementById('name-sim-box');
+        if (!box) return;
+
+        box.innerHTML =
+          '<div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;">' +
+            '<div>' +
+              '<div class="sub-title" style="margin-bottom:2px;">' + d.title + '</div>' +
+              '<div style="font-size:12px; color:var(--text-muted);">' + d.meta + '</div>' +
+            '</div>' +
+            '<span class="badge ' + d.badgeClass + '">Keselarasan Neptu 9: ' + d.pct + '%</span>' +
+          '</div>' +
+          '<div class="progress-track">' +
+            '<div class="progress-fill" style="width:' + d.pct + '%; background:' + d.color + ';"></div>' +
+          '</div>' +
+          '<p class="body-text" style="margin-top:8px;">' + d.desc + '</p>';
+      } catch (err) {
+        console.error('Name sim error:', err);
+      }
+    }
+
+    // 4. PETA SIKLUS UMUR PAL SRIGATI (USIA 29 MENUJU 30 TAHUN - 5 JAN 2027)
+    var CYCLES_DATA = [
+      { range: '0–6 Th (1997–2003)', score: 4, phase: 'Tunas Awal (Ramaswara)', now: false, desc: 'Masa kecil lincah, rasa ingin tahu tinggi, kepekaan batin mulai terlihat.' },
+      { range: '7–12 Th (2003–2009)', score: 3, phase: 'Ujian Adaptasi', now: false, desc: 'Mulai merasakan gesekan batin dengan lingkungan; belajar mandiri sejak dini.' },
+      { range: '13–18 Th (2009–2015)', score: 5, phase: 'Pancar Aura Muda', now: false, desc: 'Pergaulan luas dan kemampuan komunikasi menonjol meski batin sering gelisah.' },
+      { range: '19–24 Th (2015–2021)', score: 4, phase: 'Perjuangan & Transisi', now: false, desc: 'Fase jatuh bangun merintis jalan hidup; awal kesadaran memperbarui jati diri.' },
+      { range: '25–30 Th (2021–Jan 2027)', score: 2, phase: 'Kawah Candradimuka (Solihin→Amir)', now: true, desc: 'Fase ujian batin terbesar & pengorbanan. Di ujung fase ini (usia 29 menuju 30), nama Neo Amir dikukuhkan sebagai kunci pembuka jalan baru.' },
+      { range: '31–36 Th (2027–2033)', score: 6, phase: 'Puncak Tunggak Semi (Neo Amir)', now: false, desc: 'GERBANG EMAS! Kebangkitan karier, kemapanan finansial, dan wibawa kepemimpinan "Amir" bersinar terang.' },
+      { range: '37–42 Th (2033–2039)', score: 4, phase: 'Konsolidasi Aset', now: false, desc: 'Stabilitas ekonomi terjaga; fokus mengelola aset dan jaringan kepercayaan.' },
+      { range: '43–48 Th (2039–2045)', score: 5, phase: 'Wibawa Mantri Sinaroja', now: false, desc: 'Dihormati sebagai sosok panutan yang bijaksana dan mapan lahir batin.' },
+      { range: '49–54 Th (2045–2051)', score: 3, phase: 'Penataan & Kesehatan', now: false, desc: 'Memperlambat ritme kerja keras Capricorn untuk menjaga kesehatan dan ketenangan.' },
+      { range: '55–60 Th (2051–2057)', score: 6, phase: 'Kemuliaan Sepuh', now: false, desc: 'Menuai seluruh buah ketulusan dan keteguhan hidup dengan penuh kehormatan.' }
+    ];
+
+    function initCyclesAndAge() {
+      try {
+        var now = new Date();
+        var birth = new Date(1997, 0, 5, 23, 0, 0);
+        var thirty = new Date(2027, 0, 5, 0, 0, 0);
+
+        var age = now.getFullYear() - birth.getFullYear();
+        var m = now.getMonth() - birth.getMonth();
+        if (m < 0 || (m === 0 && now.getDate() < birth.getDate())) {
+          age--;
+        }
+
+        var ageEl = document.getElementById('header-age-label');
+        var cdEl = document.getElementById('countdown-30-label');
+        var diffDays = Math.ceil((thirty.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
+
+        if (diffDays > 0) {
+          if (ageEl) ageEl.textContent = age + ' Tahun (Menuju 30 Th)';
+          if (cdEl) cdEl.textContent = diffDays + ' Hari Lagi Menuju 5 Januari 2027';
+        } else {
+          if (ageEl) ageEl.textContent = age + ' Tahun (Fase Emas Tunggak Semi)';
+          if (cdEl) cdEl.textContent = 'Gerbang Usia 30+ Telah Terbuka!';
+        }
+
+        var barsWrap = document.getElementById('cycle-bars-container');
+        var tbody = document.getElementById('cycle-table-body');
+        if (!barsWrap || !tbody) return;
+
+        var barsHtml = '';
+        var rowsHtml = '';
+
+        for (var i = 0; i < CYCLES_DATA.length; i++) {
+          var item = CYCLES_DATA[i];
+          var pct = Math.round((item.score / 6) * 100);
+          var barColor = item.score >= 5 ? 'linear-gradient(180deg, #f6e29c, #10b981)' : (item.score <= 2 ? '#f43f5e' : '#10b981');
+
+          barsHtml +=
+            '<div class="cycle-bar-card' + (item.now ? ' current' : '') + '">' +
+              '<div style="display:flex; justify-content:space-between; font-size:11px; font-weight:700;">' +
+                '<span>' + item.range.split(' (')[0] + '</span>' +
+                '<span style="color:var(--gold-light);">' + item.score + '/6</span>' +
+              '</div>' +
+              '<div class="cycle-bar-well">' +
+                '<div class="cycle-bar-fill" style="height:' + pct + '%; background:' + barColor + ';"></div>' +
+              '</div>' +
+              '<div style="font-size:10.5px; color:var(--text-muted); text-align:center;">' + (item.now ? 'SAAT INI' : item.phase.split(' ')[0]) + '</div>' +
+            '</div>';
+
+          rowsHtml +=
+            '<tr class="' + (item.now ? 'row-current' : '') + '">' +
+              '<td style="font-weight:700; color:#fff; white-space:nowrap;">' + item.range + (item.now ? ' <span class="badge badge-gold">AKTIF</span>' : '') + '</td>' +
+              '<td style="white-space:nowrap;"><span class="badge ' + (item.score >= 5 ? 'badge-gold' : (item.score <= 2 ? 'badge-rose' : 'badge-emerald')) + '">Skor ' + item.score + '</span></td>' +
+              '<td style="color:var(--gold-light); font-weight:600;">' + item.phase + '</td>' +
+              '<td>' + item.desc + '</td>' +
+            '</tr>';
+        }
+
+        barsWrap.innerHTML = barsHtml;
+        tbody.innerHTML = rowsHtml;
+      } catch (err) {
+        console.error('Cycles init error:', err);
+      }
+    }
+
+    // 5. KALKULATOR JODOH 35 WETON
+    var HARI_LIST = [
+      { n: 'Minggu', v: 5 }, { n: 'Senin', v: 4 }, { n: 'Selasa', v: 3 },
+      { n: 'Rabu', v: 7 }, { n: 'Kamis', v: 8 }, { n: 'Jumat', v: 6 }, { n: 'Sabtu', v: 9 }
+    ];
+    var PASARAN_LIST = [
+      { n: 'Legi', v: 5 }, { n: 'Pahing', v: 9 }, { n: 'Pon', v: 7 }, { n: 'Wage', v: 4 }, { n: 'Kliwon', v: 8 }
+    ];
+    var WETON_35 = [];
+    for (var h = 0; h < HARI_LIST.length; h++) {
+      for (var p = 0; p < PASARAN_LIST.length; p++) {
+        WETON_35.push({
+          label: HARI_LIST[h].n + ' ' + PASARAN_LIST[p].n,
+          neptu: HARI_LIST[h].v + PASARAN_LIST[p].v
+        });
+      }
+    }
+
+    function initJodoh() {
+      try {
+        var sel = document.getElementById('partner-weton-select');
+        if (!sel) return;
+        var opts = '';
+        for (var i = 0; i < WETON_35.length; i++) {
+          var w = WETON_35[i];
+          opts += '<option value="' + w.label + '"' + (w.label === 'Jumat Wage' ? ' selected' : '') + '>' +
+            w.label + ' (Neptu ' + w.neptu + ')</option>';
+        }
+        sel.innerHTML = opts;
+        runJodohCalc();
+      } catch (err) {
+        console.error('Jodoh init error:', err);
+      }
+    }
+
+    function pickPartner(label) {
+      var sel = document.getElementById('partner-weton-select');
+      if (sel) {
+        sel.value = label;
+        runJodohCalc();
+      }
+    }
+
+    function runJodohCalc() {
+      try {
+        var sel = document.getElementById('partner-weton-select');
+        var out = document.getElementById('jodoh-result-area');
+        if (!sel || !out) return;
+
+        var chosen = WETON_35[0];
+        for (var i = 0; i < WETON_35.length; i++) {
+          if (WETON_35[i].label === sel.value) {
+            chosen = WETON_35[i];
+            break;
+          }
+        }
+
+        var total = 9 + chosen.neptu;
+        var r8 = total % 8 === 0 ? 8 : total % 8;
+        var r7 = total % 7 === 0 ? 7 : total % 7;
+        var r5 = total % 5 === 0 ? 5 : total % 5;
+
+        var MAP8 = {
+          1: ['PEGAT', 'Waspada Tinggi', 'Perbedaan ego berpotensi memicu konflik jika komunikasi tertutup.'],
+          2: ['RATU', 'Sangat Harmonis', 'Pasangan serasi, disegani lingkungan sekitar, dan langgeng.'],
+          3: ['JODOH', 'Jodoh Sejati', 'Sangat cocok dan saling melengkapi kekurangan hingga hari tua.'],
+          4: ['TOPO', 'Ujian Awal, Makmur Akhir', 'Awal menikah diuji adaptasi, namun hidup makmur di usia matang.'],
+          5: ['TINARI', 'Murah Rezeki', 'Selalu menemukan jalan kemudahan rezeki dalam setiap keadaan.'],
+          6: ['PADU', 'Perlu Kendali Emosi', 'Sering terjadi perdebatan kecil karena sama-sama keras pendirian.'],
+          7: ['SUJANAN', 'Waspada Cemburu', 'Rentan kesalahpahaman bila kurang keterbukaan antar pasangan.'],
+          8: ['PESTHI', 'Rukun & Tentram', 'Rumah tangga adem ayem, damai, dan rukun tanpa gejolak besar.']
+        };
+
+        var MAP7 = {
+          1: ['Wasesa Segara', 'Besar rezekinya, lapang budi pekertinya, dan berwibawa.'],
+          2: ['Tunggak Semi', 'Rezeki selalu tumbuh kembali meski sempat habis terpakai.'],
+          3: ['Satriya Wibawa', 'Mendapat kemuliaan, keluhuran derajat, dan penghormatan.'],
+          4: ['Sumur Sinaba', 'Menjadi tempat bertanya dan rujukan nasihat bagi keluarga.'],
+          5: ['Satriya Wirang', 'Perlu menjaga nama baik dan menghindari keputusan tergesa-gesa.'],
+          6: ['Bumi Kapetak', 'Tahan banting menghadapi ujian hidup meski sering memendam beban.'],
+          7: ['Lebu Katiup Angin', 'Rezeki mudah berpindah; wajib disiplin menabung dan bersedekah.']
+        };
+
+        var MAP5 = {
+          1: ['SRI', 'Murah rezeki, makmur sandang pangan, dan penuh berkah.'],
+          2: ['LUNGGUH', 'Mendapat kedudukan terhormat dan kestabilan derajat.'],
+          3: ['GEDHONG', 'Berkecukupan harta benda dan memiliki tabungan masa depan.'],
+          4: ['LARA', 'Perlu menjaga kesehatan fisik maupun batin agar tidak mudah lelah.'],
+          5: ['PATI', 'Memerlukan sedekah tolak bala dan kesabaran ekstra.']
+        };
+
+        var isGoldMatch = (chosen.neptu === 10 || chosen.neptu === 14 || chosen.neptu === 15);
+        var bannerHtml = isGoldMatch
+          ? '<div class="inset-box" style="border-color:rgba(212,175,55,0.55); background:rgba(212,175,55,0.12); margin-bottom:14px;">' +
+              '<strong style="color:var(--gold-light);">&#9733; Pasangan Emas untuk Neo Amir:</strong> ' +
+              '<span class="body-text">Weton <strong>' + chosen.label + ' (Neptu ' + chosen.neptu + ')</strong> sangat selaras mendampingi karakter Capricorn &amp; Senin Legi Neo Amir.</span>' +
+            '</div>'
+          : '<div class="inset-box" style="margin-bottom:14px;">' +
+              '<strong style="color:var(--emerald-light);">Catatan Penyelaras:</strong> ' +
+              '<span class="body-text">Karena Neo Amir cenderung memendam beban sendiri, komunikasi terbuka dan saling menghargai sangat penting bersama <strong>' + chosen.label + '</strong>.</span>' +
+            '</div>';
+
+        out.innerHTML =
+          '<div class="inset-box" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; border-color:var(--border-gold);">' +
+            '<div>' +
+              '<span style="font-size:11px; color:var(--text-muted);">Total Neptu Gabungan</span>' +
+              '<div class="sub-title" style="margin-bottom:0;">9 (Neo Amir) + ' + chosen.neptu + ' (' + chosen.label + ') = <span style="color:var(--gold-light);">' + total + '</span></div>' +
+            '</div>' +
+            '<span class="badge badge-emerald" style="font-size:12px; padding:6px 12px;">' + MAP8[r8][0] + ' &bull; ' + MAP8[r8][1] + '</span>' +
+          '</div>' +
+          bannerHtml +
+          '<div class="grid-3">' +
+            '<div class="inset-box"><span class="eyebrow eyebrow-gold">1. Dibagi 8 (Sisa ' + r8 + ')</span><div class="sub-title">' + MAP8[r8][0] + '</div><p class="body-text" style="font-size:13px;">' + MAP8[r8][2] + '</p></div>' +
+            '<div class="inset-box"><span class="eyebrow">2. Pancasuda 7 (Sisa ' + r7 + ')</span><div class="sub-title">' + MAP7[r7][0] + '</div><p class="body-text" style="font-size:13px;">' + MAP7[r7][1] + '</p></div>' +
+            '<div class="inset-box"><span class="eyebrow eyebrow-gold">3. Siklus 5 (Sisa ' + r5 + ')</span><div class="sub-title">' + MAP5[r5][0] + '</div><p class="body-text" style="font-size:13px;">' + MAP5[r5][1] + '</p></div>' +
+          '</div>';
+      } catch (err) {
+        console.error('Jodoh calc error:', err);
+      }
+    }
+
+    // 6. KALENDER SELAPANAN (35 HARIAN)
+    function initSelapanan() {
+      try {
+        var today = new Date();
+        today.setHours(0, 0, 0, 0);
+
+        var bulanIndo = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember'];
+        var hariIndo = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+
+        function formatIndo(d) {
+          return hariIndo[d.getDay()] + ', ' + d.getDate() + ' ' + bulanIndo[d.getMonth()] + ' ' + d.getFullYear();
+        }
+
+        var todayLbl = document.getElementById('today-label');
+        if (todayLbl) todayLbl.textContent = 'Hari Ini: ' + formatIndo(today);
+
+        // Referensi pasti Senin Legi: 14 Desember 2026
+        var ref = new Date(2026, 11, 14);
+        ref.setHours(0, 0, 0, 0);
+        var msDay = 86400000;
+        var diff = Math.round((today.getTime() - ref.getTime()) / msDay);
+        var mod = ((diff % 35) + 35) % 35;
+        var waitFirst = mod === 0 ? 0 : (35 - mod);
+
+        var wrap = document.getElementById('selapanan-cards');
+        if (!wrap) return;
+        var html = '';
+
+        for (var i = 0; i < 3; i++) {
+          var wait = waitFirst + (i * 35);
+          var target = new Date(today.getTime() + wait * msDay);
+          var statusTxt = wait === 0 ? 'HARI INI (Weton Neo Amir!)' : (wait + ' Hari Lagi');
+
+          html +=
+            '<div class="inset-box" style="' + (wait === 0 ? 'border-color:var(--gold-main); background:rgba(212,175,55,0.12);' : '') + '">' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">' +
+                '<span class="eyebrow eyebrow-gold" style="margin:0;">Selapan Ke-' + (i + 1) + '</span>' +
+                '<span class="badge ' + (wait === 0 ? 'badge-gold' : 'badge-emerald') + '">' + statusTxt + '</span>' +
+              '</div>' +
+              '<div class="sub-title">Senin Legi</div>' +
+              '<div style="font-size:13px; color:#fff;">' + target.getDate() + ' ' + bulanIndo[target.getMonth()] + ' ' + target.getFullYear() + '</div>' +
+              '<div style="font-size:11.5px; color:var(--text-muted); margin-top:8px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.06);">Momen utama doa batin: Pukul 23:00 WIB</div>' +
+            '</div>';
+        }
+        wrap.innerHTML = html;
+      } catch (err) {
+        console.error('Selapanan init error:', err);
+      }
+    }
+
+    // 7. FITUR SALIN KODE HTML GITHUB ANTI-GAGAL DI HP (3 LAPIS FALLBACK)
+    function getFullSourceCode() {
+      if (CLEAN_DOCUMENT_HTML && CLEAN_DOCUMENT_HTML.length > 500) {
+        return CLEAN_DOCUMENT_HTML;
+      }
+      return '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+    }
+
+    function fillCodeTextarea() {
+      var ta = document.getElementById('github-code-textarea');
+      if (ta && !ta.value) {
+        ta.value = getFullSourceCode();
+      }
+    }
+
+    function selectAllCodeBox() {
+      var ta = document.getElementById('github-code-textarea');
+      if (!ta) return;
+      fillCodeTextarea();
+      ta.focus();
+      ta.select();
+      try {
+        ta.setSelectionRange(0, ta.value.length);
+      } catch (e) {}
+      showToast('Semua teks kode sudah dipilih. Ketuk "Salin / Copy" di menu HP Anda.');
+    }
+
+    function copyStandaloneHtml() {
+      var code = getFullSourceCode();
+      fillCodeTextarea();
+
+      // Lapis 1: Modern Clipboard API
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(code).then(function () {
+          showToast('Berhasil! Seluruh kode index.html Neo Amir sudah disalin.');
+        }).catch(function () {
+          fallbackExecCommandCopy(code);
+        });
+      } else {
+        fallbackExecCommandCopy(code);
+      }
+    }
+
+    function fallbackExecCommandCopy(code) {
+      try {
+        var temp = document.createElement('textarea');
+        temp.value = code;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'fixed';
+        temp.style.top = '0';
+        temp.style.left = '-9999px';
+        document.body.appendChild(temp);
+        temp.focus();
+        temp.select();
+        temp.setSelectionRange(0, temp.value.length);
+        var ok = document.execCommand('copy');
+        document.body.removeChild(temp);
+        if (ok) {
+          showToast('Berhasil! Kode index.html Neo Amir sudah disalin.');
+          return;
+        }
+      } catch (e) {}
+      // Lapis 3: Sorot textarea manual jika WebView memblokir akses clipboard otomatis
+      selectAllCodeBox();
+    }
+
+    // 8. INISIALISASI AMAN SAAT HALAMAN SELESAI DIMUAT
+    function bootstrapApp() {
+      renderNameSim('amir');
+      initCyclesAndAge();
+      initJodoh();
+      initSelapanan();
+      fillCodeTextarea();
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootstrapApp);
+    } else {
+      bootstrapApp();
+    }
+  </script>
+</body>
+  </html>
